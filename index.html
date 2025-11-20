@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Order Management Dashboard</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="dashboard-container">
+      <!-- Main Content -->
+      <div class="main-content">
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1 class="page-title">Order Management</h1>
+          <p class="page-subtitle">Track and manage all customer orders</p>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+          <div class="stat-card shipped">
+            <div class="stat-label">Shipped Orders</div>
+            <div class="stat-value">248</div>
+            <div class="stat-change">↑ 12.5%</div>
+          </div>
+
+          <div class="stat-card pending">
+            <div class="stat-label">Pending Orders</div>
+            <div class="stat-value">45</div>
+            <div class="stat-change negative">↑ 3.2%</div>
+          </div>
+
+          <div class="stat-card cancelled">
+            <div class="stat-label">Cancelled Orders</div>
+            <div class="stat-value">12</div>
+            <div class="stat-change">↓ 2.1%</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-label">Total Revenue</div>
+            <div class="stat-value">$45.2K</div>
+            <div class="stat-change">↑ 8.4%</div>
+          </div>
+        </div>
+
+        <!-- Search Section -->
+        <div class="search-section">
+          <input
+            type="text"
+            class="search-input"
+            placeholder="Search by order ID, customer name or email..."
+          />
+          <button class="filter-btn">Filter</button>
+          <button class="export-btn">Export PDF</button>
+        </div>
+
+        <!-- Orders Table -->
+        <div class="orders-table">
+          <div class="table-header">
+            <div>Order ID</div>
+            <div>Customer</div>
+            <div>Amount</div>
+            <div>Date</div>
+            <div>Status</div>
+            <div></div>
+          </div>
+
+          <!-- Order Row 1 -->
+          <div class="table-row">
+            <div class="order-id">ORD-10234</div>
+            <div class="customer-cell">
+              <span class="customer-name">John Smith</span>
+              <span class="customer-email">john.smith@email.com</span>
+            </div>
+            <div class="amount">$1,299.99</div>
+            <div class="date">Oct 15, 2025</div>
+            <div class="status-badge status-shipped">Shipped</div>
+            <button class="action-menu">⋮</button>
+          </div>
+
+          <!-- Order Row 2 -->
+          <div class="table-row">
+            <div class="order-id">ORD-10233</div>
+            <div class="customer-cell">
+              <span class="customer-name">Sarah Johnson</span>
+              <span class="customer-email">sarah.j@email.com</span>
+            </div>
+            <div class="amount">$849.50</div>
+            <div class="date">Oct 14, 2025</div>
+            <div class="status-badge status-pending">Pending</div>
+            <button class="action-menu">⋮</button>
+          </div>
+
+          <!-- Order Row 3 -->
+          <div class="table-row">
+            <div class="order-id">ORD-10232</div>
+            <div class="customer-cell">
+              <span class="customer-name">Emma Williams</span>
+              <span class="customer-email">emma.w@email.com</span>
+            </div>
+            <div class="amount">$2,450.00</div>
+            <div class="date">Oct 13, 2025</div>
+            <div class="status-badge status-shipped">Shipped</div>
+            <button class="action-menu">⋮</button>
+          </div>
+
+          <!-- Order Row 4 -->
+          <div class="table-row">
+            <div class="order-id">ORD-10231</div>
+            <div class="customer-cell">
+              <span class="customer-name">Michael Brown</span>
+              <span class="customer-email">michael.b@email.com</span>
+            </div>
+            <div class="amount">$599.99</div>
+            <div class="date">Oct 12, 2025</div>
+            <div class="status-badge status-cancelled">Cancelled</div>
+            <button class="action-menu">⋮</button>
+          </div>
+
+          <!-- Order Row 5 -->
+          <div class="table-row">
+            <div class="order-id">ORD-10230</div>
+            <div class="customer-cell">
+              <span class="customer-name">Lisa Anderson</span>
+              <span class="customer-email">lisa.a@email.com</span>
+            </div>
+            <div class="amount">$1,750.00</div>
+            <div class="date">Oct 11, 2025</div>
+            <div class="status-badge status-shipped">Shipped</div>
+            <button class="action-menu">⋮</button>
+          </div>
+
+          <!-- Order Row 6 -->
+          <div class="table-row">
+            <div class="order-id">ORD-10229</div>
+            <div class="customer-cell">
+              <span class="customer-name">David Miller</span>
+              <span class="customer-email">david.m@email.com</span>
+            </div>
+            <div class="amount">$925.75</div>
+            <div class="date">Oct 10, 2025</div>
+            <div class="status-badge status-pending">Pending</div>
+            <button class="action-menu">⋮</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <!-- Customer Info Card -->
+        <div class="sidebar-card">
+          <div class="sidebar-title">Selected Customer</div>
+
+          <div class="customer-info">
+            <div class="customer-avatar">JS</div>
+
+            <div class="customer-details">
+              <h3>John Smith</h3>
+              <p>john.smith@email.com</p>
+              <p>+1 (555) 123-4567</p>
+            </div>
+          </div>
+
+          <div
+            style="
+              margin-top: 1rem;
+              display: flex;
+              flex-direction: column;
+              gap: 0.6rem;
+            "
+          >
+            <div class="info-item">
+              <span class="info-label">Total Orders</span>
+              <span class="info-value">24</span>
+            </div>
+
+            <div class="info-item">
+              <span class="info-label">Total Spent</span>
+              <span class="info-value">$18,450</span>
+            </div>
+
+            <div class="info-item">
+              <span class="info-label">Member Since</span>
+              <span class="info-value">Jan 2024</span>
+            </div>
+
+            <div class="info-item">
+              <span class="info-label">Status</span>
+              <span class="info-value" style="color: var(--successColor)"
+                >Active</span
+              >
+            </div>
+          </div>
+
+          <button class="action-sidebar-btn" style="margin-top: 1rem">
+            Send Invoice
+          </button>
+        </div>
+
+        <!-- Recent Activity Card -->
+        <div class="sidebar-card">
+          <div class="sidebar-title">Recent Activity</div>
+
+          <div class="recent-activity">
+            <div class="activity-item completed">
+              <div class="activity-time">2 hours ago</div>
+              <div class="activity-text">Order ORD-10234 shipped</div>
+            </div>
+
+            <div class="activity-item completed">
+              <div class="activity-time">1 day ago</div>
+              <div class="activity-text">Payment received for ORD-10232</div>
+            </div>
+
+            <div class="activity-item">
+              <div class="activity-time">2 days ago</div>
+              <div class="activity-text">Order ORD-10231 cancelled</div>
+            </div>
+
+            <div class="activity-item completed">
+              <div class="activity-time">3 days ago</div>
+              <div class="activity-text">New order ORD-10230 received</div>
+            </div>
+
+            <div class="activity-item completed">
+              <div class="activity-time">5 days ago</div>
+              <div class="activity-text">Order ORD-10229 delivered</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
